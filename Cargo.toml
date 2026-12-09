@@ -1,0 +1,17 @@
+[package]
+name = "nexo-panel"
+version = "1.1.0"
+edition = "2021"
+license = "MIT"
+description = "Panel TUI de sistema y motor LLM local (ratatui)"
+
+[[bin]]
+name = "nexo-panel"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30"
+crossterm = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
